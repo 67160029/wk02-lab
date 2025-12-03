@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#articles">บทความ</a></li>
+          <li><a href="#about">เกี่ยวกับเรา</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="articles">
+        <article>
+          <h2>เกี่ยวกับฉัน</h2>
+          <p>
+            <figure>
+              <picture>
+                <source media="(min-width:650px)" srcset="images1.jpg" />
+                <img src="images1.jpg" alt="profile" style="width: auto" />
+              </picture>
+              <figcaption>
+                สวัสดีครับ ผมชื่อ นายหวัง ปี้ เรียนอยู่ที่มหาวิทยาลัยบูรพา ปี 2
+                คณะวิทยาการสารสนเทศ สาขา ITDI
+              </figcaption>
+            </figure>
+          </p>
+        </article>
+        <article>
+          <h2>ข้อมูลส่วนตัว</h2>
+          <p>
+            <figure>
+              <figcaption>
+                เกิดเมื่อวันที่ 17 กันยายน พ.ศ.2548 ตอนนี้อายุ 20 ปี
+                งานอดิเรกที่ชอบทำคือ กิน นอน เล่นเกม
+              </figcaption>
+            </figure>
+          </p>
+        </article>
+        <article>
+          <h2>ผลงาน</h2>
+          <p>
+            <figure>
+              <figcaption>
+                ทำเว็บไซต์แนะนำตัวด้วย HTML/CSS เว็บ Dashboard พื้นฐานด้วย PHP +
+                SQL เว็บบันทึกข้อมูล Mini CRUD ชนะเลิศเขียนโค้ด ภาษา JavaScript
+                ตอน 8 ขวบ
+              </figcaption>
+            </figure>
+          </p>
+        </article>
+        <h2>ทักษะ</h2>
+        <figure>
+          <figcaption>
+            <table border="1">
+              <tr>
+                <th>ทักษะ</th>
+                <th>ระดับ</th>
+              </tr>
+              <tr>
+                <td>HTML</td>
+                <td>⭐⭐⭐</td>
+              </tr>
+              <tr>
+                <td>CSS</td>
+                <td>⭐⭐</td>
+              </tr>
+              <tr>
+                <td>JavaScript</td>
+                <td>⭐⭐⭐⭐⭐</td>
+              </tr>
+            </table>
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+    <footer>
+      <nav>
+        <h2>ติดต่อ</h2>
+        <section>
+          <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <label for="fname">ชื่อจริง:</label>
+            <input type="text" id="fname" name="firstname" required />
+            <p>
+              <label for="lname">นามสกุล:</label>
+              <input type="text" id="lname" name="lastname" required />
+            </p>
+            <label for="email">อีเมล:</label>
+            <input type="email" id="email" name="email" required />
+            <legend>ข้อมูลเพิ่มเติม:</legend>
+            <textarea id="message" name="message" rows="5" cols="40"></textarea>
+          </fieldset>
+          <button type="submit">ส่งข้อมูล</button>
+          <button type="reset">ยกเลิก</button>
+        </section>
+      </nav>
+    </footer>
+  </body>
+</html>
